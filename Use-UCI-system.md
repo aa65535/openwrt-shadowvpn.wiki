@@ -8,17 +8,17 @@
 
 **以下为有效的 option (可以使用 set 或者 delete 增删改)**  
 
- Option             | Description
- -------------------|-----------------------------------
- `enable`           | 总开关 `[0.关闭 1.开启]`
- `server`           | 服务器地址
- `port`             | 服务器端口
- `password`         | 密码
- `concurrency`      | 并发连接数 默认:1
- `mtu`              | 设置MTU 默认:1440
- `intf`             | VPN 接口名称 默认:tun0
- `route_mode`       | 路由模式 `[0.全局模式 1.国内路由 2.国外路由]`
- `route_file`       | 路由表文件, 需要根据路由模式使用不同的文件
+ Option           | Description
+ -----------------|-----------------------------------
+ enable           | 总开关 `[0.关闭 1.开启]`
+ server           | 服务器地址
+ port             | 服务器端口
+ password         | 密码
+ concurrency      | 并发连接数 默认:1
+ mtu              | 设置MTU 默认:1440
+ intf             | VPN 接口名称 默认:tun0
+ route_mode       | 路由模式 `[0.全局模式 1.国内路由 2.国外路由]`
+ route_file       | 路由表文件, 需要根据路由模式使用不同的文件
 
 **命令示例**
 
